@@ -1,0 +1,19 @@
+PS C:\Users\91701\Desktop\unet-master> cd unet-master2
+PS C:\Users\91701\Desktop\unet-master\unet-master2> unet_env\Scripts\activate
+(unet_env) PS C:\Users\91701\Desktop\unet-master\unet-master2> python main.py     
+2025-10-22 18:31:41.061991: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-10-22 18:31:48.737337: W tensorflow/tsl/framework/cpu_allocator_impl.cc:83] Allocation of 37748736 exceeds 10% of free system memory.
+2025-10-22 18:31:49.637342: W tensorflow/tsl/framework/cpu_allocator_impl.cc:83] Allocation of 37748736 exceeds 10% of free system memory.
+2025-10-22 18:31:49.680715: W tensorflow/tsl/framework/cpu_allocator_impl.cc:83] Allocation of 37748736 exceeds 10% of free system memory.
+Found 30 images belonging to 1 classes.
+Found 30 images belonging to 1 classes.
+2025-10-22 18:31:58.168360: W tensorflow/tsl/framework/cpu_allocator_impl.cc:83] Allocation of 37748736 exceeds 10% of free system memory.
+2025-10-22 18:31:58.426354: W tensorflow/tsl/framework/cpu_allocator_impl.cc:83] Allocation of 37748736 exceeds 10% of free system memory.
+50/50 [==============================] - ETA: 0s - loss: 0.4619 - accuracy: 0.7782     
+Epoch 1: loss improved from inf to 0.46186, saving model to unet_membrane.hdf5
+C:\Users\91701\Desktop\unet-master\unet-master2\unet_env\Lib\site-packages\keras\src\engine\training.py:3000: UserWarning: You are saving your model as an HDF5 file via `model.save()`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')`.
+  saving_api.save_model(
+50/50 [==============================] - 3229s 63s/step - loss: 0.4619 - accuracy: 0.7782
+30/30 [==============================] - 104s 3s/step
+(unet_env) PS C:\Users\91701\Desktop\unet-master\unet-master2> 
